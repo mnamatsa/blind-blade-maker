@@ -4,6 +4,8 @@ Makes 3D-printable, snap-together blind blades of any length. Everything (joint 
 STL / 3MF / STEP export) runs in the browser with replicad + OpenCascade compiled to WebAssembly.
 No server, nothing uploaded.
 
+**Use it online:** https://mnamatsa.github.io/blind-blade-maker/
+
 - `Blind Blade Maker.html`: one self-contained file (about 11 MB, the CAD kernel is gzipped inside).
   Double-click it (or run `blind-blade`), or send it to someone.
 - `dist/`: the same app as separate files (`index.html`, `app.js`, `replicad_single.wasm`) for any
