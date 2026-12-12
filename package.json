@@ -7,8 +7,8 @@
     "test": "node tests/volumes.mjs"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "Mark Namatsaliuk",
+  "license": "MIT",
   "type": "module",
   "dependencies": {
     "esbuild": "^0.28.2",
@@ -16,5 +16,6 @@
     "replicad-opencascadejs": "^1.2.1",
     "three": "^0.160.0"
   },
-  "private": true
+  "private": true,
+  "repository": "github:mnamatsa/blind-blade-maker"
 }

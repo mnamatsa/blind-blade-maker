@@ -30,8 +30,9 @@ The geometry reproduces the SolidCraft design `D:\Fun Projects\Blind Blade\Blind
 Sources: `src/plan.js` (planner), `src/geometry.js` (pieces), `src/export.js` (files),
 `src/main.js` (page), `src/index.html` (template). `dist/` is a build output and is not committed.
 
-## Third-party code
+## License
 
+MIT, see [LICENSE](LICENSE). The bundled third-party code keeps its own licenses:
 `Blind Blade Maker.html` bundles [replicad](https://replicad.xyz) (MIT),
 [replicad-opencascadejs](https://github.com/sgenoud/replicad), a WebAssembly build of
 [Open CASCADE Technology](https://dev.opencascade.org) (LGPL-2.1), and [three.js](https://threejs.org) (MIT).
